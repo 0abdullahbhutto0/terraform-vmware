@@ -1,0 +1,6 @@
+vmrest_user     = "your-vmrest-username"
+vmrest_password = "your-vmrest-password"
+base_vm_id      = "your-ubuntu-base-vm-id"
+ssh_user        = "your-ssh-username"
+ssh_password    = "your-ssh-password"
+db_password     = "your-strong-db-password"

@@ -1,0 +1,39 @@
+# Local Terraform directories
+**/.terraform/*
+
+# State files (can contain sensitive values and IDs)
+*.tfstate
+*.tfstate.*
+
+# Variable files containing secrets/local config
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Excluded Azure folder
+azure/
+
+# Local archives & environment/key files
+*.rar
+*.zip
+.env
+*.pem
+*.key
+
+# OS junk
+.DS_Store
+Thumbs.db
